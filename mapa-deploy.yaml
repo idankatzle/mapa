@@ -16,8 +16,8 @@ spec:
     spec:
       containers:
       - name: mapa-container
-        # Replace 'mapa:latest' with your registry path after pushing
-        image: mapa:latest 
+        image: image-registry.openshift-image-registry.svc:5000/default/mapa-build:latest
+        imagePullPolicy: Always
         ports:
         - containerPort: 8080
 ---
